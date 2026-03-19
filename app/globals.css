@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --saffron: #E8732A;
+  --saffron-light: #F59E5A;
+  --saffron-pale: #FFF4EC;
+  --gold: #C9942A;
+  --cream: #FFFDF9;
+  --charcoal: #2C2825;
+  --muted: #8A7E74;
+  --border: #EDE8E0;
+  --bg: #FAFAF8;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--charcoal);
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--border); }
+::-webkit-scrollbar-thumb { background: var(--saffron-light); border-radius: 3px; }
+
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.msg-anim { animation: fadeSlideIn 0.35s ease forwards; }
+
+@keyframes dot {
+  0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+  40% { transform: scale(1); opacity: 1; }
+}
+.dot-1 { animation: dot 1.2s infinite 0s; }
+.dot-2 { animation: dot 1.2s infinite 0.2s; }
+.dot-3 { animation: dot 1.2s infinite 0.4s; }
